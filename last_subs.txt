@@ -1311,7 +1311,6 @@ ops.coda.io
 opsb.prod-ei-automations.grammarlyaws.com
 oracle.core-prod.grammarlyaws.com
 orc.grammarly.com
-orchestra.pplane.grammarly.io
 origin.coda.io
 origin.dev.coda.io
 origin.head.coda.io
@@ -1579,7 +1578,6 @@ prod-data-plane-green.core-prod.grammarlyaws.com
 prod-data-plane-green.prod-data-plane.grammarlyaws.com
 prod-data-plane.core-prod.grammarlyaws.com
 prod-data-plane.grammarlyaws.com
-prod-data-plane.prod-data-plane.grammarlyaws.com
 prod-data-platform.grammarlyaws.com
 prod-data-private-https.acquisition.grammarlyaws.com
 prod-data-private.acquisition.grammarlyaws.com
@@ -1808,7 +1806,6 @@ qa-analytics.grammarlyaws.com
 qa-android.grammarlyaws.com
 qa-anniversary-swag-store.grammarlyaws.com
 qa-artifactory.artifactory.qa-platform.grammarlyaws.com
-qa-artifactory.grammarlyaws.com
 qa-artifactory.platform.grammarlyaws.com
 qa-artur-demo-33.qa-platform.grammarlyaws.com
 qa-artur-demo-java.qa-platform.grammarlyaws.com
@@ -2015,7 +2012,6 @@ qa-payments-public-api.qa-billing.grammarlyaws.com
 qa-payments-webhooks.qa-billing.grammarlyaws.com
 qa-platform-green.qa-platform.grammarlyaws.com
 qa-platform.grammarlyaws.com
-qa-platform.qa-platform.grammarlyaws.com
 qa-poc-nodejs-api.sandbox.grammarlyaws.com
 qa-poc-nodejs-fargate-api.sandbox.grammarlyaws.com
 qa-privacy.qa-privacy.grammarlyaws.com
@@ -2541,7 +2537,6 @@ vpce-qa-airflow.qa-nlp-processing.grammarlyaws.com
 vpce-qa-apisix.qa-data-plane.grammarlyaws.com
 vpce-qa-artifactory.qa-platform.grammarlyaws.com
 vpce-qa-auth.qa-auth.grammarlyaws.com
-vpce-qa-common-api-wr-ins.qa-core.grammarlyaws.com
 vpce-qa-common-api.qa-data-plane.grammarlyaws.com
 vpce-qa-cortex-ui.qa-platform.grammarlyaws.com
 vpce-qa-datacat-red.qa-nlp-processing.grammarlyaws.com
@@ -2606,6 +2601,7 @@ www.blog.grammarly.com
 www.blog.superhuman.com
 www.coda.io
 www.dev.grammarly.com
+www.dev.grammarly.io
 www.dev.v.grammarly.com
 www.grammarly.com
 www.narnia.it.grammarlyaws.com
