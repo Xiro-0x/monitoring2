@@ -41,6 +41,9 @@
 89b9931.assets.preprod-design-system.grammarlyaws.com
 8m96zhjt3x.grammarly.com
 93dd71a.assets.preprod-design-system.grammarlyaws.com
+_dmarc.coda.io
+_dmarc.grammarly.com
+_dmarc.superhuman.com
 a11ada7.assets.preprod-design-system.grammarlyaws.com
 a4e072f5e3.preprod-design-system.grammarlyaws.com
 a5b9ac7.assets.preprod-design-system.grammarlyaws.com
@@ -92,6 +95,7 @@ admin.qa-proofit.grammarlyaws.com
 admin.staging.coda.io
 admin.superhuman.com
 adminka.acme.superhuman.com
+adminka.apple.superhuman.com
 adminka.grammarly.com
 adminka.palantir.superhuman.com
 af.grammarly.com
@@ -183,6 +187,7 @@ api-ekms.qa-ekms.grammarlyaws.com
 api-mtls.temporal.grammarly.io
 api-private-ekms.qa-ekms.grammarlyaws.com
 api.acme.superhuman.com
+api.apple.superhuman.com
 api.billing.grammarly.com
 api.cortex.grammarly.io
 api.de-provisioner.prod-corp-eng.grammarlyaws.com
@@ -633,12 +638,15 @@ elastic-data.grammarly.io
 elastic.grammarly.io
 elb-irl-amz.nimbus.bitdefender.netauth.grammarly.com
 em.grammarly.com
+em136.cs.grammarly.com
 email-assets.superhuman.com
+email-cdn.grammarly.com
 email-link.superhuman.com
 email.coda.io
 email.gh-mail.coda.io
 email.grammarly.com
 email.recruiting.grammarly.com
+email.superhuman.com
 emailfeedback.grammarly.com
 embeddings-indexing.adhoc.coda.io
 embeddings-indexing.coda.io
@@ -787,6 +795,7 @@ gates.qa-experimentation.grammarlyaws.com
 gates.superhuman.com
 gateway-plane.argo.grammarly.io
 gateway.acme.superhuman.com
+gateway.apple.superhuman.com
 gateway.grammarly.com
 gateway.gwplane.grammarly.io
 gateway.k8s-green.qa-core.grammarlyaws.com
@@ -1021,6 +1030,7 @@ hidden.fridge.prod-fridge.grammarlyaws.com
 hidden.fridge.qa-fridge.grammarlyaws.com
 hidden.sensei.preprod-sensei.grammarlyaws.com
 hidden.sensei.qa-sensei.grammarlyaws.com
+highspot.grammarly.com
 homie-bot.gwplane.grammarly.io
 hs.superhuman.com
 huayang.adhoc.coda.io
@@ -1131,6 +1141,7 @@ linear.gitlab.grammarly.io
 links.superhuman.com
 localhost.em.grammarly.com
 localhost.security.grammarly.com
+localhost.send.grammarly.com
 log-at.grammarly.io
 log-balto.grammarly.io
 log-csp.grammarly.io
@@ -2226,8 +2237,10 @@ schema-registry.qa-core.grammarlyaws.com
 schemas.grammarly.com
 sdb.grammarly.com
 sdm-gateway-1-us-east-1.coda.io
+sdm-gateway-1.adhoc.coda.io
 sdm-gateway-1.coda.io
 sdm-gateway-2-us-east-1.coda.io
+sdm-gateway-2.adhoc.coda.io
 sdm-gateway-2.coda.io
 sdm-gateway-us-east-1.head.coda.io
 sdm-gateway.adhoc.coda.io
@@ -2360,6 +2373,9 @@ statsig.coda.io
 status.coda.io
 status.grammarly.com
 status.superhuman.com
+statuspage-notifications.coda.io
+statuspage-notifications.grammarly.com
+statuspage-notifications.notifications.grammarly.com
 stereoscope.grammarly.io
 stereoscope.preprod-clang-toolkit.grammarlyaws.com
 stereoscope.prod-clang-toolkit.grammarlyaws.com
